@@ -72,3 +72,6 @@ git clone https://github.com/moulikasridhar-hub/idempotent-endpoint-design
 
 ---
 
+👩‍💻 Author
+
+Rapolu Moulika Sridhar
